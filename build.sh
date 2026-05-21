@@ -1,9 +1,9 @@
 #!/bin/bash
 set -e
 
-ART_URL="https://trialcpnyac.jfrog.io/artifactory"
+ART_URL="http://172.20.180.121:8082/artifactory"    
 REPO="SEH"
-ART_USER="amitajoshi1992@gmail.com"
+ART_USER="admin"
 ART_API_KEY=$1
 
 npm install
